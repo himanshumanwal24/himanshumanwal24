@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Himanshu 👋
 
-<!--
-**himanshumanwal24/himanshumanwal24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💼 Technical Support Specialist focused on troubleshooting SaaS platforms, networking issues, and system reliability.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Skills
+- Windows Troubleshooting
+- Networking: TCP/IP, DNS, DHCP
+- SMTP & Email Systems
+- PowerShell Automation
+- Remote Support Tools: TeamViewer
+- Technical Documentation
+- Root Cause Analysis
+
+---
+
+## 📌 Featured Projects
+
+### SMTP Email Flow & Troubleshooting
+A practical documentation and scripting project that explains SMTP email flow and how to troubleshoot sender, SMTP server, DNS, and recipient-side issues.
+
+### TeamViewer Troubleshooting Guide
+Coming soon.
+
+---
+
+## 📈 What I Focus On
+- Troubleshooting complex technical issues
+- Identifying root causes
+- Writing clear technical documentation
+- Improving support processes
+- Creating reusable troubleshooting scripts
+
+---
+
+## 📫 Connect With Me
+- LinkedIn: Add your LinkedIn link here
